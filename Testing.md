@@ -2,12 +2,13 @@
 
 [Resource](https://jestjs.io/docs/en/tutorial-react-native)
 
-`// Install dependencies
+```// Install dependencies
 npm install --save-dev jest babel-jest jest-react-native babel-preset-react-native react-test-renderer
-`
+```
 
 Add
-`// package.json
+
+```// package.json
 "scripts": {
   "test": "jest"
 },
@@ -16,4 +17,4 @@ Add
     "transformIgnorePatterns": [
       "node_modules/(?!(jest-)?react-native|react-clone-referenced-element|@react-native-community|expo(nent)?|@expo(nent)?/.*|react-navigation|@react-navigation/.*|@unimodules/.*|unimodules|sentry-expo|native-base)"
     ]
-}`
+}```
