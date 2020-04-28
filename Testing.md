@@ -19,7 +19,8 @@ Add
     ]
 }
 ```
-```// .babelrc
+```
+// .babelrc
 {
   "presets": ["react-native"]
 }
