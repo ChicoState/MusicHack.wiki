@@ -8,7 +8,8 @@ npm install --save-dev jest babel-jest jest-react-native babel-preset-react-nati
 
 Add
 
-```// package.json
+```
+// package.json
 "scripts": {
   "test": "jest"
 },
