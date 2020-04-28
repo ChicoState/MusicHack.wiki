@@ -26,3 +26,5 @@ Add
   "presets": ["react-native"]
 }
 ```
+
+Run `npm test`
