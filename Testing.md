@@ -1,4 +1,4 @@
-#Testing
+# Testing
 
 [Resource](https://jestjs.io/docs/en/tutorial-react-native)
 
@@ -8,7 +8,7 @@ npm install --save-dev jest babel-jest jest-react-native babel-preset-react-nati
 
 Add
 
-#// package.json
+# // package.json
 ```
 "scripts": {
   "test": "jest"
@@ -20,7 +20,7 @@ Add
     ]
 }
 ```
-#// .babelrc
+# // .babelrc
 ```
 {
   "presets": ["react-native"]
@@ -29,8 +29,9 @@ Add
 
 Run `npm test`
 
-#Snapshot Test (Component):
-#// Intro.js
+# Snapshot Test (Component):
+
+# // Intro.js
 ```
 import React, {Component} from 'react';
 import {StyleSheet, Text, View} from 'react-native';
@@ -68,7 +69,7 @@ export default class Intro extends Component {
 }
 ```
 
-#// __tests__/Intro-test.js
+# // __tests__/Intro-test.js
 ```
 import React from 'react';
 import Intro from '../Intro';
@@ -81,7 +82,7 @@ test('renders correctly', () => {
 });
 ```
 
-#// __tests__/__snapshots__/Intro-test.js.snap
+# // __tests__/__snapshots__/Intro-test.js.snap
 ```
 exports[`Intro renders correctly 1`] = `
 <View
