@@ -8,3 +8,4 @@ Features:
 * Share songs with a friend by link
 
 * [API usage](https://github.com/ChicoState/MusicHack/wiki/Deezer-Api)
+* [Testing guide](https://github.com/ChicoState/MusicHack/wiki/Testing)
