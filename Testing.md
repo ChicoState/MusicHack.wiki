@@ -197,7 +197,8 @@ Object {
   "id": 3,
   "name": "LeBron James",
 }
-`;```
+`;
+```
 
 Also can use:
 
