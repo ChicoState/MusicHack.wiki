@@ -18,8 +18,11 @@ API / Usage
 The public API of react-native-testing-library is focused around these essential methods:
 
 `render` – deeply renders given React element and returns helpers to query the output components.
+
 `fireEvent` - invokes named event handler on the element.
+
 `waitForElement` - waits for non-deterministic periods of time until your element appears or times out.
+
 `flushMicrotasksQueue` - waits for microtasks queue to flush.
 
 
