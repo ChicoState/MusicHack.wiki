@@ -1,5 +1,27 @@
 # Testing
 
+Create `__tests__` under `src` folder
+
+[React Native Testing Library](https://github.com/callstack/react-native-testing-library)
+[Library Home Page](https://callstack.github.io/react-native-testing-library/)
+
+Installation
+
+```
+yarn add --dev react-native-testing-library
+```
+
+[Example Test](https://github.com/callstack/react-native-testing-library/blob/master/src/__tests__/questionsBoard.test.js)
+
+API / Usage
+The public API of react-native-testing-library is focused around these essential methods:
+
+`render` – deeply renders given React element and returns helpers to query the output components.
+`fireEvent` - invokes named event handler on the element.
+`waitForElement` - waits for non-deterministic periods of time until your element appears or times out.
+`flushMicrotasksQueue` - waits for microtasks queue to flush.
+
+
 [Resource](https://jestjs.io/docs/en/tutorial-react-native)
 
 ```// Install dependencies
@@ -30,6 +52,7 @@ Add
 Run `npm test`
 
 # Snapshot Test (Component):
+Tests if snapshot renders as expected(complete match)
 
 # Intro.js
 ```
@@ -118,3 +141,32 @@ exports[`Intro renders correctly 1`] = `
 `;
 ```
 Run `npm test`
+
+# Property Matchers
+```
+it('will fail every time', () => {
+  const user = {
+    createdAt: new Date(),
+    id: Math.floor(Math.random() * 20),
+    name: 'LeBron James',
+  };
+
+  expect(user).toMatchSnapshot();
+});
+
+// Snapshot
+exports[`will fail every time 1`] = `
+Object {
+  "createdAt": 2018-05-19T23:36:09.816Z,
+  "id": 3,
+  "name": "LeBron James",
+}
+`;```
+
+Also can use:
+
+```
+"createdAt": Any<Date>,
+  "id": Any<Number>,
+```
+To test for expected value types.
