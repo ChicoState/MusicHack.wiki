@@ -19,6 +19,34 @@ The public API of react-native-testing-library is focused around these essential
 
 [render](https://callstack.github.io/react-native-testing-library/docs/api#render) – deeply renders given React element and returns helpers to query the output components.
 
+Defined as:
+
+```
+function render(
+  component: React.Element<any>,
+  options?: {
+    /* A React Component that renders `component` as children */
+    wrapper?: React.ComponentType<any>,
+    /* You won't often use this, but it's helpful when testing refs */
+    createNodeMock: (element: React.Element<any>) => any,
+  }
+): RenderResult {}
+```
+
+Deeply renders given React element and returns helpers to query the output components structure.
+
+```
+import { render } from 'react-native-testing-library';
+import { QuestionsBoard } from '../QuestionsBoard';
+
+test('should verify two questions', () => {
+  const { queryAllByA11yRole } = render(<QuestionsBoard {...props} />);
+  const allQuestions = queryAllByA11yRole('header');
+
+  expect(allQuestions).toHaveLength(2);
+});
+```
+
 [fireEvent](https://callstack.github.io/react-native-testing-library/docs/api#fireevent) - invokes named event handler on the element.
 
 [waitForElement](https://callstack.github.io/react-native-testing-library/docs/api#waitforelement) - waits for non-deterministic periods of time until your element appears or times out.
