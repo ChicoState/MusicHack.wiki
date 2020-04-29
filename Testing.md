@@ -3,6 +3,7 @@
 Create `__tests__` under `src` folder
 
 [React Native Testing Library](https://github.com/callstack/react-native-testing-library)
+
 [Library Home Page](https://callstack.github.io/react-native-testing-library/)
 
 Installation
