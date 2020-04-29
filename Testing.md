@@ -21,7 +21,7 @@ The public API of react-native-testing-library is focused around these essential
 
 Defined as:
 
-```react-native
+```javascript
 function render(
   component: React.Element<any>,
   options?: {
@@ -35,7 +35,7 @@ function render(
 
 Deeply renders given React element and returns helpers to query the output components structure.
 
-```
+```javascript
 import { render } from 'react-native-testing-library';
 import { QuestionsBoard } from '../QuestionsBoard';
 
@@ -58,14 +58,16 @@ test('should verify two questions', () => {
 
 [Jest Framrwork](https://jestjs.io/docs/en/tutorial-react-native)
 
-```// Install dependencies
+```
+// Install dependencies
 npm install --save-dev jest babel-jest jest-react-native babel-preset-react-native react-test-renderer
 ```
 
 Add
 
 # package.json
-```
+
+```javascript
 "scripts": {
   "test": "jest"
 },
@@ -89,7 +91,7 @@ Run `npm test`
 Tests if snapshot renders as expected(complete match)
 
 # Intro.js
-```
+```javascript
 import React, {Component} from 'react';
 import {StyleSheet, Text, View} from 'react-native';
 
@@ -127,7 +129,7 @@ export default class Intro extends Component {
 ```
 
 # __tests__/Intro-test.js
-```
+```javascript
 import React from 'react';
 import Intro from '../Intro';
 
@@ -140,7 +142,7 @@ test('renders correctly', () => {
 ```
 
 # __tests__/__snapshots__/Intro-test.js.snap
-```
+```javascript
 exports[`Intro renders correctly 1`] = `
 <View
   style={
@@ -177,7 +179,7 @@ exports[`Intro renders correctly 1`] = `
 Run `npm test`
 
 # Property Matchers
-```
+```javascript
 it('will fail every time', () => {
   const user = {
     createdAt: new Date(),
@@ -199,7 +201,7 @@ Object {
 
 Also can use:
 
-```
+```javascript
 "createdAt": Any<Date>,
   "id": Any<Number>,
 ```
