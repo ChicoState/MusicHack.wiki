@@ -21,7 +21,7 @@ The public API of react-native-testing-library is focused around these essential
 
 Defined as:
 
-```javascript
+```react-native
 function render(
   component: React.Element<any>,
   options?: {
