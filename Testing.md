@@ -17,7 +17,7 @@ yarn add --dev react-native-testing-library
 API / Usage
 The public API of react-native-testing-library is focused around these essential methods:
 
-`render` – deeply renders given React element and returns helpers to query the output components.
+`[render](https://callstack.github.io/react-native-testing-library/docs/api#render)` – deeply renders given React element and returns helpers to query the output components.
 
 `fireEvent` - invokes named event handler on the element.
 
