@@ -23,7 +23,9 @@ The public API of react-native-testing-library is focused around these essential
 `flushMicrotasksQueue` - waits for microtasks queue to flush.
 
 
-[Resource](https://jestjs.io/docs/en/tutorial-react-native)
+# Jest
+
+[Jest Framrwork](https://jestjs.io/docs/en/tutorial-react-native)
 
 ```// Install dependencies
 npm install --save-dev jest babel-jest jest-react-native babel-preset-react-native react-test-renderer
