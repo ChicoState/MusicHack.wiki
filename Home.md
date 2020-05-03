@@ -9,3 +9,7 @@ Features:
 
 * [API usage](https://github.com/ChicoState/MusicHack/wiki/Deezer-Api)
 * [Testing guide](https://github.com/ChicoState/MusicHack/wiki/Testing)
+
+
+
+* [Report statistics](https://github.com/ChicoState/MusicHack/wiki/Report-statistics)
