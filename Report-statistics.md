@@ -11,7 +11,7 @@
 
 [Resource+](https://medium.com/better-programming/code-coverage-reports-and-custom-configuration-with-istanbul-jest-and-react-34e44c968b7c)
 
-[Jenkins pipeline testing examples](https://medium.com/@elisegev/running-tests-and-creating-code-coverage-reports-for-react-nodejs-project-continuously-with-60312b6a2dd0)
+static analysis tools - [Jenkins pipeline testing examples](https://medium.com/@elisegev/running-tests-and-creating-code-coverage-reports-for-react-nodejs-project-continuously-with-60312b6a2dd0)
 
 
 [cyclomatic complexity tool?](https://eslint.org/)
